@@ -1,0 +1,3 @@
+Quiero probar a encriptar un archivo txt, he pedido a chatgpt que me lo encripte con c++ pero no se si el codigo proporciuonado encripta alguna manera de ver el archivo o el contenido, o encripta algun tipo de contraseña para acceder.
+
+asi que este documento servira a prueba
